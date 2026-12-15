@@ -362,6 +362,9 @@
   "multi_select_hint": {
     "message": "Klik - zaznacz • Ctrl+klik - kilka"
   },
+  "seasonal_decorations": {
+    "message": "Dekoracje sezonowe"
+  },
   "dark_mode_title": {
     "message": "Tryb ciemny"
   },

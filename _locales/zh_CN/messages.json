@@ -362,6 +362,9 @@
   "multi_select_hint": {
     "message": "点击 - 选择 • Ctrl+点击 - 多选"
   },
+  "seasonal_decorations": {
+    "message": "节日装饰"
+  },
   "dark_mode_title": {
     "message": "暗黑模式"
   },

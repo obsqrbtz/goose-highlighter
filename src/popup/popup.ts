@@ -1,5 +1,6 @@
 import { browserAPI } from '../utils/browser.js';
 import { PopupController } from './PopupController.js';
+import { decorateHeader } from './holidayHeader.js';
 
 const savedTheme = localStorage.getItem('theme');
 if (savedTheme === 'light') {
@@ -45,6 +46,7 @@ function displayVersion(): void {
 document.addEventListener('DOMContentLoaded', async () => {
   localizePage();
   displayVersion();
+  decorateHeader();
   const controller = new PopupController();
   await controller.initialize();
 

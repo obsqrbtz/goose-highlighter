@@ -362,6 +362,9 @@
   "multi_select_hint": {
     "message": "Clique - selecionar • Ctrl+clique - vários"
   },
+  "seasonal_decorations": {
+    "message": "Decorações sazonais"
+  },
   "dark_mode_title": {
     "message": "Modo escuro"
   },

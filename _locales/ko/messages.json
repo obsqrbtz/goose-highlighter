@@ -362,6 +362,9 @@
     "multi_select_hint": {
         "message": "클릭 - 선택 • Ctrl+클릭 - 여러 개"
     },
+    "seasonal_decorations": {
+        "message": "시즌 장식"
+    },
     "dark_mode_title": {
         "message": "다크 모드"
     },

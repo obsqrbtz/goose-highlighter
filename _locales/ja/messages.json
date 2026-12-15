@@ -362,6 +362,9 @@
     "multi_select_hint": {
         "message": "クリック - 選択 • Ctrl+クリック - 複数"
     },
+    "seasonal_decorations": {
+        "message": "季節の飾り"
+    },
     "dark_mode_title": {
         "message": "ダークモード"
     },

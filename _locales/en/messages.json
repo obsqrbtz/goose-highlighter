@@ -403,6 +403,9 @@
   "multi_select_hint": {
     "message": "Click - select • Ctrl+click - select multiple"
   },
+  "seasonal_decorations": {
+    "message": "Seasonal decorations"
+  },
   "dark_mode_title": {
     "message": "Dark Mode"
   },

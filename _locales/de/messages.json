@@ -330,6 +330,9 @@
   "multi_select_hint": {
     "message": "Klick - auswählen • Strg+Klick - mehrere"
   },
+  "seasonal_decorations": {
+    "message": "Saisonale Dekoration"
+  },
   "dark_mode_title": {
     "message": "Dunkelmodus"
   },

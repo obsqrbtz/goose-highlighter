@@ -362,6 +362,9 @@
   "multi_select_hint": {
     "message": "Tıklama - seç • Ctrl+tıklama - birden fazla"
   },
+  "seasonal_decorations": {
+    "message": "Mevsimsel süslemeler"
+  },
   "dark_mode_title": {
     "message": "Karanlık Mod"
   },

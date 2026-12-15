@@ -375,6 +375,9 @@
   "multi_select_hint": {
     "message": "Клик - выбрать • Ctrl+клик - выбрать несколько"
   },
+  "seasonal_decorations": {
+    "message": "Праздничные украшения"
+  },
   "dark_mode_title": {
     "message": "Темная тема"
   },

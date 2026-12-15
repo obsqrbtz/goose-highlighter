@@ -362,6 +362,9 @@
     "multi_select_hint": {
         "message": "क्लिक - चुनें • Ctrl+क्लिक - कई"
     },
+    "seasonal_decorations": {
+        "message": "त्योहारों की सजावट"
+    },
     "dark_mode_title": {
         "message": "डार्क मोड"
     },
