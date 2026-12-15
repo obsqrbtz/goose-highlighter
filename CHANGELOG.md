@@ -1,3 +1,10 @@
+# [1.15.0](https://github.com/obsqrbtz/goose-highlighter/compare/v1.14.1...v1.15.0) (2026-12-15)
+
+
+### Features
+
+* add seasonal Christmas decorations to popup ([86ac6b9](https://github.com/obsqrbtz/goose-highlighter/commit/86ac6b9a2f60ea2c65cc758963930a11185833df))
+
 ## [1.14.1](https://github.com/obsqrbtz/goose-highlighter/compare/v1.14.0...v1.14.1) (2026-11-13)
 
 
